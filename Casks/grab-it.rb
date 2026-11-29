@@ -1,8 +1,8 @@
 cask "grab-it" do
-  version "0.16.1"
-  sha256 "c6ca6ba7f8fa596a959d34b0de5933e391d33c28c9f229a2ddc5e60b5a9f1e4a"
+  version "0.17.0"
+  sha256 "b1f1f4ec3b522b549e3040e4a8f2254b5d812139c9c073d4e3410fb4ee8ca024"
 
-  url "https://github.com/kerwincarpede/grab-it/releases/download/v0.16.1/Grab-it_0.16.1_universal.dmg"
+  url "https://github.com/kerwincarpede/grab-it/releases/download/v0.17.0/Grab-it_0.17.0_universal.dmg"
   name "Grab-it"
   desc "Screenshot, annotate and paste anywhere"
   homepage "https://kerwincarpede.github.io/grab-it/"
