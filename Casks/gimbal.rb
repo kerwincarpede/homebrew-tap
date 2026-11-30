@@ -1,8 +1,8 @@
 cask "gimbal" do
-  version "0.10.0"
-  sha256 "f7d3b7e1a8d3dee5789835c988b09aec6d23e352ee5b04ceccfea1b718a2d53c"
+  version "0.11.0"
+  sha256 "28e95429a08227363fa4bc041825a72bdbce61c24e02026f9cb6e2b35c6708ca"
 
-  url "https://github.com/kerwincarpede/gimbal/releases/download/v0.10.0/Gimbal_0.10.0_aarch64.dmg"
+  url "https://github.com/kerwincarpede/gimbal/releases/download/v0.11.0/Gimbal_0.11.0_aarch64.dmg"
   name "Gimbal"
   desc "Open project workspaces and arrange their windows from one key"
   homepage "https://kerwincarpede.github.io/gimbal/"
