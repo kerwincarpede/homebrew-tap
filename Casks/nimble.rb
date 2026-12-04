@@ -1,8 +1,8 @@
 cask "nimble" do
-  version "0.1.0"
-  sha256 "887a45dc475284a8e59149e5953f3c1182bbe93a1f5cd7b0c91de8d45612de52"
+  version "0.33.0"
+  sha256 "de914bf7048654f5f901680a0a498ac519f0a60e6f8e6dbdf39fcb2be1d4fbba"
 
-  url "https://github.com/kerwincarpede/nimble/releases/download/v0.1.0/Nimble_0.1.0_aarch64.dmg"
+  url "https://github.com/kerwincarpede/nimble/releases/download/v0.33.0/Nimble_0.33.0_aarch64.dmg"
   name "Nimble"
   desc "Open project workspaces and arrange their windows from one key"
   homepage "https://kerwincarpede.github.io/nimble/"
