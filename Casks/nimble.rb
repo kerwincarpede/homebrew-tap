@@ -1,8 +1,8 @@
 cask "nimble" do
-  version "0.53.6"
-  sha256 "d5f286718eb125989658318cc229399c6b121b6f0fc347122efd6d3d53dc5ff1"
+  version "0.71.4"
+  sha256 "8dcb5203b6e0416b074c481d830b6049a85b8c6422398086e9ba0e0068f62342"
 
-  url "https://github.com/kerwincarpede/nimble/releases/download/v0.53.6/Nimble_0.53.6_aarch64.dmg"
+  url "https://github.com/kerwincarpede/nimble/releases/download/v0.71.4/Nimble_0.71.4_aarch64.dmg"
   name "Nimble"
   desc "Open project workspaces and arrange their windows from one key"
   homepage "https://kerwincarpede.github.io/nimble/"
@@ -11,6 +11,7 @@ cask "nimble" do
   depends_on arch: :arm64
 
   app "Nimble.app"
+  binary "#{appdir}/Nimble.app/Contents/MacOS/nimble"
 
   # Nimble is not notarized: clear the quarantine flag so it opens without
   # the Gatekeeper prompt.
